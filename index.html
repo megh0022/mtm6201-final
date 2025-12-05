@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <a class="skip-link visually-hidden-focusable" href="#main-content">
+  Skip to main content
+</a>
+
+<header class="site-header" role="banner" itemscope itemtype="https://schema.org/Organization">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Main navigation">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Site logo" width="48" height="48" class="me-2">
+        <span class="visually-hidden" itemprop="name">Your Site Name</span>
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#main-nav"
+              aria-controls="main-nav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse justify-content-end" id="main-nav">
+        <ul class="navbar-nav align-items-lg-center mb-2 mb-lg-0" role="menubar">
+          
+          <li class="nav-item" role="none">
+            <a class="nav-link active" href="index.html" aria-current="page" role="menuitem">Home</a>
+          </li>
+
+          <li class="nav-item" role="none">
+            <a class="nav-link" href="team.html" role="menuitem">Team</a>
+          </li>
+
+          <li class="nav-item" role="none">
+            <a class="nav-link" href="contact.html" role="menuitem">Contact</a>
+          </li>
+
+          <!-- EN / FR switch -->
+          <li class="nav-item ms-lg-3" role="none">
+            <div class="btn-group" role="group" aria-label="Language switch">
+              <button type="button" class="btn btn-sm btn-outline-primary" aria-pressed="true">EN</button>
+              <button type="button" class="btn btn-sm btn-outline-primary">FR</button>
+            </div>
+          </li>
+
+          <!-- Profile icon -->
+          <li class="nav-item ms-lg-3" role="none">
+            <a id="profile-link" class="nav-link" href="contact.html#forum"
+               role="menuitem" aria-label="Profile and forum">
+              <img src="images/icons8-profile-32.png" alt="Profile icon" width="24" height="24">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+
+
+
+
+
+
+
+<main id="main-content" tabindex="-1">
+<section id="hero-events" class="hero-events section" aria-labelledby="hero-heading">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000" aria-roledescription="carousel">
+    
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Show first event"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Show second event"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <picture>
+          <source srcset="https://picsum.photos/1600/700?random=1" media="(min-width: 992px)">
+          <source srcset="https://picsum.photos/992/600?random=1" media="(min-width: 768px)">
+          <img src="https://picsum.photos/768/500?random=1"
+               class="d-block w-100"
+               alt="Families enjoying the inclusive recreation centre pool.">
+        </picture>
+
+        <div class="hero-overlay">
+          <h1 id="hero-heading" class="hero-title">
+            Dive into our inclusive center
+          </h1>
+
+          <article class="event-card" aria-label="Featured event: Family Swim Night">
+            <div class="event-card-inner d-flex align-items-center">
+              
+              <div class="event-avatar me-3">
+                <img src="images/icons8-profile-64.png"
+                     alt="Event organizer profile icon"
+                     width="48" height="48">
+              </div>
+
+              <div class="event-content flex-grow-1">
+                <p class="event-date mb-1">Thursday, Nov 2025</p>
+                <h2 class="event-title h5 mb-1">Family Swim Night</h2>
+                <p class="event-text mb-0">
+                  Bring the whole family for a fun and relaxing evening in the pool! Our Family Swim Night welcomes swimmers of all ages and abilities. Enjoy open swim time with music, pool floats, and lifeguards on duty to ensure everyone’s safety. Wheelchair-accessible entry and family change rooms are available.
+                </p>
+              </div>
+
+              <div class="event-next ms-3">
+                <button class="btn btn-link event-next-btn" type="button"
+                        data-bs-target="#heroCarousel" data-bs-slide="next"
+                        aria-label="Show next event">
+                  &rsaquo;
+                </button>
+              </div>
+
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 (placeholder for another event) -->
+      <div class="carousel-item">
+        <picture>
+          <source srcset="https://picsum.photos/1600/700?random=2" media="(min-width: 992px)">
+          <source srcset="https://picsum.photos/992/600?random=2" media="(min-width: 768px)">
+          <img src="https://picsum.photos/768/500?random=2"
+               class="d-block w-100"
+               alt="Community members participating in activities at the centre.">
+        </picture>
+
+        <div class="hero-overlay">
+          <h1 class="hero-title">
+            Dive into our inclusive center
+          </h1>
+
+          <article class="event-card" aria-label="Featured event: Community Fitness Class">
+            <div class="event-card-inner d-flex align-items-center">
+              
+              <div class="event-avatar me-3">
+                <img src="images/icons8-profile-64.png"
+                     alt="Event organizer profile icon"
+                     width="48" height="48">
+              </div>
+
+              <div class="event-content flex-grow-1">
+                <p class="event-date mb-1">Saturday, Nov 2025</p>
+                <h2 class="event-title h5 mb-1">Community Fitness Class</h2>
+                <p class="event-text mb-0">
+                  Join our low-impact, all-levels fitness session designed for an inclusive community. Modifications, support, and accessible equipment are available for everyone.
+                </p>
+              </div>
+
+              <div class="event-next ms-3">
+                <button class="btn btn-link event-next-btn" type="button"
+                        data-bs-target="#heroCarousel" data-bs-slide="next"
+                        aria-label="Show next event">
+                  &rsaquo;
+                </button>
+              </div>
+
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+
+  </div>
+</section>
+<section id="services" class="section-services py-5" aria-labelledby="services-heading">
+  <div class="container">
+
+    <!-- Title centered in the 2nd column (3 columns of 4/12 each) -->
+    <div class="row mb-4">
+      <div class="col-md-4"></div>
+      <div class="col-md-4 text-center">
+        <h2 id="services-heading" class="h2 mb-0">
+          Our Services
+        </h2>
+      </div>
+      <div class="col-md-4"></div>
+    </div>
+
+    <!-- 3 rectangles, each: image left, text right -->
+    <div class="row g-4" role="list">
+
+      <!-- Service 1 -->
+      <div class="col-12" role="listitem">
+        <article class="service-card d-flex flex-column flex-md-row align-items-start bg-white rounded-4 p-3 p-md-4">
+          <div class="service-image flex-shrink-0 me-md-4 mb-3 mb-md-0">
+            <img src="https://picsum.photos/160/160?random=11"
+                 alt="Accessible swimming pool at the recreation centre"
+                 class="img-fluid rounded-3">
+          </div>
+          <div class="service-body flex-grow-1">
+            <h3 class="h5 mb-2">Aquatic Activities</h3>
+            <p class="mb-0">
+              Inclusive lane swims, family swims, and learn-to-swim lessons with warm water,
+              ramps, and trained lifeguards supporting all comfort and ability levels.
+            </p>
+          </div>
+        </article>
+      </div>
+
+
+
+
+
+   <section id="services" class="services section py-5" aria-labelledby="services-heading">
+  <div class="container">
+
+    <div class="row mb-4">
+      <div class="col-lg-8 mx-auto text-center">
+        <p class="section-kicker text-uppercase fw-semibold text-muted">
+          Our services
+        </p>
+        <h2 id="services-heading" class="h1 mb-3">
+          Programs for every body and every ability
+        </h2>
+        <p class="lead mb-0">
+          From lane swims to adaptive fitness classes, our recreation centre is designed to welcome everyone in a safe, inclusive environment.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4" role="list">
+
+      <div class="col-md-6 col-lg-3" role="listitem">
+        <article class="service-card h-100 p-4 rounded-4 shadow-sm bg-white" aria-label="Aquatic programs">
+          <h3 class="h5 mb-2">Aquatic programs</h3>
+          <p class="small mb-3">
+            Family swim, lane swim, and learn-to-swim lessons with certified lifeguards and warm, accessible pools.
+          </p>
+          <p class="service-tag badge rounded-pill">
+            All ages
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3" role="listitem">
+        <article class="service-card h-100 p-4 rounded-4 shadow-sm bg-white" aria-label="Fitness and wellness">
+          <h3 class="h5 mb-2">Fitness &amp; wellness</h3>
+          <p class="small mb-3">
+            Low-impact classes, strength training, and gentle movement sessions with options for all mobility levels.
+          </p>
+          <p class="service-tag badge rounded-pill">
+            Low-impact
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3" role="listitem">
+        <article class="service-card h-100 p-4 rounded-4 shadow-sm bg-white" aria-label="Inclusive programs">
+          <h3 class="h5 mb-2">Inclusive programs</h3>
+          <p class="small mb-3">
+            Sensory-friendly hours, adaptive equipment, and trained staff to support participants with diverse needs.
+          </p>
+          <p class="service-tag badge rounded-pill">
+            Accessible
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-3" role="listitem">
+        <article class="service-card h-100 p-4 rounded-4 shadow-sm bg-white" aria-label="Community events">
+          <h3 class="h5 mb-2">Community events</h3>
+          <p class="small mb-3">
+            Seasonal family nights, workshops, and community gatherings that bring neighbours together.
+          </p>
+          <p class="service-tag badge rounded-pill">
+            Family friendly
+          </p>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="pricing" class="section-pricing py-5" aria-labelledby="pricing-heading">
+  <div class="container">
+
+    <!-- Title centered -->
+    <div class="row mb-4">
+      <div class="col-md-4"></div>
+      <div class="col-md-4 text-center">
+        <h2 id="pricing-heading" class="h2 mb-2">Membership plans</h2>
+        <p class="mb-0">Choose the option that fits how often you visit our recreation centre.</p>
+      </div>
+      <div class="col-md-4"></div>
+    </div>
+
+    <!-- 3 pricing boxes -->
+    <div class="row g-4 justify-content-center" role="list">
+
+      <!-- VIP Plan -->
+      <div class="col-md-4" role="listitem">
+        <article class="pricing-card bg-white rounded-4 p-4" aria-label="VIP plan">
+          <h3 class="h5 mb-3 text-center">VIP plan</h3>
+
+          <p class="pricing-price text-center mb-3">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount">150</span>
+            <span class="pricing-period">/ mo</span>
+          </p>
+
+          <ul class="pricing-features mb-4">
+            <li>Access to 7 activities</li>
+            <li>Full guidance from staff</li>
+            <li>Enhanced security</li>
+            <li>Free Wi-Fi</li>
+            <li>Special care for all categories</li>
+          </ul>
+
+          <div class="pricing-cta text-center">
+            <a href="contact.html#membership" class="btn btn-pricing">Button</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Normal Plan (featured) -->
+      <div class="col-md-4" role="listitem">
+        <article class="pricing-card pricing-card-featured bg-white rounded-4 p-4" aria-label="Normal plan">
+          <h3 class="h5 mb-3 text-center">Normal plan</h3>
+
+          <p class="pricing-price text-center mb-3">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount">50</span>
+            <span class="pricing-period">/ mo</span>
+          </p>
+
+          <ul class="pricing-features mb-4">
+            <li>Access to 1 activity</li>
+            <li>Full guidance</li>
+            <li>Security included</li>
+            <li>Free Wi-Fi</li>
+            <li>Special care for all categories</li>
+          </ul>
+
+          <div class="pricing-cta text-center">
+            <a href="contact.html#membership" class="btn btn-pricing">Button</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Family Plan -->
+      <div class="col-md-4" role="listitem">
+        <article class="pricing-card bg-white rounded-4 p-4" aria-label="Family plan">
+          <h3 class="h5 mb-3 text-center">Family plan</h3>
+
+          <p class="pricing-price text-center mb-3">
+            <span class="pricing-currency">$</span>
+            <span class="pricing-amount">60</span>
+            <span class="pricing-period">/ wk</span>
+          </p>
+
+          <ul class="pricing-features mb-4">
+            <li>Access to 4 activities for each member</li>
+            <li>Free Wi-Fi</li>
+            <li>Up to 4 family members</li>
+          </ul>
+
+          <div class="pricing-cta text-center">
+            <a href="contact.html#membership" class="btn btn-pricing">Button</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <!-- Decorative dots -->
+    <div class="d-flex justify-content-center align-items-center mt-4" aria-hidden="true">
+      <span class="pricing-dot"></span>
+      <span class="pricing-dot pricing-dot-active"></span>
+      <span class="pricing-dot"></span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+
+
+<footer class="site-footer mt-5" role="contentinfo">
+  <div class="container py-5 text-white">
+
+    <div class="row g-4">
+
+      <!-- Column 1: Logo + description -->
+      <div class="col-md-4">
+        <div class="footer-logo mb-3">
+          <img src="images/logo.png" alt="Active Life Centre logo" width="70" height="70">
+        </div>
+
+        <p class="small mb-2">
+          Inclusive programs, fun activities, and a welcoming space for every body and every ability.
+        </p>
+
+        <p class="small mb-0">© 2025 Active Life Centre</p>
+      </div>
+
+      <!-- Column 2: Quick links -->
+      <div class="col-md-4">
+        <h4 class="footer-title mb-3">Quick links</h4>
+        <ul class="footer-links list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact info -->
+      <div class="col-md-4">
+        <h4 class="footer-title mb-3">Contact us</h4>
+        <ul class="footer-links list-unstyled">
+          <li>Email: info@activelife.ca</li>
+          <li>Phone: +1 555-0123</li>
+          <li>Hours: 8am – 9pm</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+
+    
+</body>
+</html>

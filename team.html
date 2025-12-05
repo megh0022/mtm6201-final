@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+    <a class="skip-link visually-hidden-focusable" href="#main-content">
+  Skip to main content
+</a>
+
+<header class="site-header" role="banner" itemscope itemtype="https://schema.org/Organization">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Main navigation">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Site logo" width="48" height="48" class="me-2">
+        <span class="visually-hidden" itemprop="name">Your Site Name</span>
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#main-nav"
+              aria-controls="main-nav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse justify-content-end" id="main-nav">
+        <ul class="navbar-nav align-items-lg-center mb-2 mb-lg-0" role="menubar">
+          
+          <li class="nav-item" role="none">
+            <a class="nav-link active" href="index.html" aria-current="page" role="menuitem">Home</a>
+          </li>
+
+          <li class="nav-item" role="none">
+            <a class="nav-link" href="team.html" role="menuitem">Team</a>
+          </li>
+
+          <li class="nav-item" role="none">
+            <a class="nav-link" href="contact.html" role="menuitem">Contact</a>
+          </li>
+
+          <!-- EN / FR switch -->
+          <li class="nav-item ms-lg-3" role="none">
+            <div class="btn-group" role="group" aria-label="Language switch">
+              <button type="button" class="btn btn-sm btn-outline-primary" aria-pressed="true">EN</button>
+              <button type="button" class="btn btn-sm btn-outline-primary">FR</button>
+            </div>
+          </li>
+
+          <!-- Profile icon -->
+          <li class="nav-item ms-lg-3" role="none">
+            <a id="profile-link" class="nav-link" href="contact.html#forum"
+               role="menuitem" aria-label="Profile and forum">
+              <img src="images/icons8-profile-32.png" alt="Profile icon" width="24" height="24">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section id="hero-events" class="hero-events section" aria-labelledby="hero-heading">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000" aria-roledescription="carousel">
+    
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Show first slide"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Show second slide"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <picture>
+          <source srcset="https://picsum.photos/1600/700?random=1" media="(min-width: 992px)">
+          <source srcset="https://picsum.photos/992/600?random=1" media="(min-width: 768px)">
+          <img src="https://picsum.photos/768/500?random=1"
+               class="d-block w-100"
+               alt="Families enjoying the inclusive recreation centre pool.">
+        </picture>
+
+        <div class="hero-overlay">
+          <h1 id="hero-heading" class="hero-title">
+            MEET OUR TEAM MEMBERS
+          </h1>
+          <p class="hero-subtitle">
+            We don’t just teach movement — we build community.
+          </p>
+
+          <article class="event-card" aria-label="About our team">
+            <div class="event-card-inner d-flex flex-column">
+              <h2 class="event-title h5 mb-2">Story Time</h2>
+              <p class="event-text mb-0">
+                The Active Life Centre team is made up of highly qualified and caring professionals who believe that fitness and wellness should be accessible to everyone. Our instructors, coaches, and staff are certified in their fields and dedicated to creating a safe, supportive, and inclusive environment for people of all ages and abilities. Whether you’re joining your first class or returning for your weekly routine, our team is here to guide, motivate, and celebrate every step of your journey.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 (same structure, different background image if you want) -->
+      <div class="carousel-item">
+        <picture>
+          <source srcset="https://picsum.photos/1600/700?random=2" media="(min-width: 992px)">
+          <source srcset="https://picsum.photos/992/600?random=2" media="(min-width: 768px)">
+          <img src="https://picsum.photos/768/500?random=2"
+               class="d-block w-100"
+               alt="Community members participating in activities at the centre.">
+        </picture>
+
+        <div class="hero-overlay">
+          <h1 class="hero-title">
+            MEET OUR TEAM MEMBERS
+          </h1>
+          <p class="hero-subtitle">
+            We don’t just teach movement — we build community.
+          </p>
+
+          <article class="event-card" aria-label="About our team">
+            <div class="event-card-inner d-flex flex-column">
+              <h2 class="event-title h5 mb-2">Story Time</h2>
+              <p class="event-text mb-0">
+                The Active Life Centre team is made up of highly qualified and caring professionals who believe that fitness and wellness should be accessible to everyone. Our instructors, coaches, and staff are certified in their fields and dedicated to creating a safe, supportive, and inclusive environment for people of all ages and abilities. Whether you’re joining your first class or returning for your weekly routine, our team is here to guide, motivate, and celebrate every step of your journey.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="team-section py-5" aria-labelledby="team-heading">
+  <div class="container text-center">
+
+    <!-- Section Title -->
+    <h2 id="team-heading" class="fw-bold text-purple mb-2">Our Featured Instructors</h2>
+    <p class="text-muted mb-5">Meet our qualified team members</p>
+
+    <div class="row justify-content-center g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4">
+        <div class="card team-card mx-auto p-3">
+          <div class="d-flex justify-content-between">
+            <span class="icon-btn">★</span>
+            <span class="icon-btn">⋮</span>
+          </div>
+
+          <img src="https://picsum.photos/200?random=1"
+               class="rounded-circle mx-auto mt-3 mb-3 shadow-sm"
+               alt="Random portrait 1">
+
+          <h5 class="fw-semibold">Alison Kiara</h5>
+          <p class="text-muted small mb-1">yoga instructor</p>
+          <p class="text-secondary small">all categories</p>
+
+          <p class="fw-semibold small mb-1">989-653-2986</p>
+          <a href="mailto:alisonkiara@hommy.com" class="text-primary small">
+            alisonkiara@hommy.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4">
+        <div class="card team-card team-card-center mx-auto p-3">
+          <div class="d-flex justify-content-between">
+            <span class="icon-btn">★</span>
+            <span class="icon-btn">⋮</span>
+          </div>
+
+          <img src="https://picsum.photos/200?random=2"
+               class="rounded-circle mx-auto mt-3 mb-3 shadow-sm"
+               alt="Random portrait 2">
+
+          <h5 class="fw-semibold">Dianne Sabin</h5>
+          <p class="text-muted small mb-1">dance instructor</p>
+          <p class="text-secondary small">kids only</p>
+
+          <p class="fw-semibold small mb-1">989-653-2550</p>
+          <a href="mailto:hdianne@hommy.com" class="text-primary small">
+            hdianne@hommy.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4">
+        <div class="card team-card mx-auto p-3">
+          <div class="d-flex justify-content-between">
+            <span class="icon-btn">★</span>
+            <span class="icon-btn">⋮</span>
+          </div>
+
+          <img src="https://picsum.photos/200?random=3"
+               class="rounded-circle mx-auto mt-3 mb-3 shadow-sm"
+               alt="Random portrait 3">
+
+          <h5 class="fw-semibold">Shawn Ramirez</h5>
+          <p class="text-muted small mb-1">art instructor</p>
+          <p class="text-secondary small">all categories</p>
+
+          <p class="fw-semibold small mb-1">989-653-2986</p>
+          <a href="mailto:iamrami@hommy.com" class="text-primary small">
+            iamrami@hommy.com
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel dots -->
+    <div class="d-flex justify-content-center gap-2 mt-4">
+      <span class="carousel-dot active-dot"></span>
+      <span class="carousel-dot"></span>
+      <span class="carousel-dot"></span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+</main>
+<footer class="site-footer mt-5" role="contentinfo">
+  <div class="container py-5 text-white">
+
+    <div class="row g-4">
+
+      <!-- Column 1: Logo + description -->
+      <div class="col-md-4">
+        <div class="footer-logo mb-3">
+          <img src="images/logo.png" alt="Active Life Centre logo" width="70" height="70">
+        </div>
+
+        <p class="small mb-2">
+          Inclusive programs, fun activities, and a welcoming space for every body and every ability.
+        </p>
+
+        <p class="small mb-0">© 2025 Active Life Centre</p>
+      </div>
+
+      <!-- Column 2: Quick links -->
+      <div class="col-md-4">
+        <h4 class="footer-title mb-3">Quick links</h4>
+        <ul class="footer-links list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact info -->
+      <div class="col-md-4">
+        <h4 class="footer-title mb-3">Contact us</h4>
+        <ul class="footer-links list-unstyled">
+          <li>Email: info@activelife.ca</li>
+          <li>Phone: +1 555-0123</li>
+          <li>Hours: 8am – 9pm</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
